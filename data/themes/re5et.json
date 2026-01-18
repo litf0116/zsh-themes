@@ -1,0 +1,22 @@
+{
+  "id": "re5et",
+  "name": "re5et",
+  "description": "",
+  "category": "classic",
+  "tags": [
+    "git"
+  ],
+  "colors": {
+    "primary": "#ffffff",
+    "background": "#000000",
+    "text": "#ffffff"
+  },
+  "colorScheme": "dark",
+  "source": "official",
+  "isFeatured": false,
+  "installCommands": {
+    "ohMyZsh": "zsh themes:install re5et",
+    "direct": "git clone https://github.com/ohmyzsh/ohmyzsh.git ~/.oh-my-zsh && echo \"ZSH_THEME=re5et\" >> ~/.zshrc"
+  },
+  "lastUpdated": "2026-01-18"
+}

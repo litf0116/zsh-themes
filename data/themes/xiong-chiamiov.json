@@ -1,0 +1,20 @@
+{
+  "id": "xiong-chiamiov",
+  "name": "xiong-chiamiov",
+  "description": "",
+  "category": "classic",
+  "tags": [],
+  "colors": {
+    "primary": "#ffffff",
+    "background": "#000000",
+    "text": "#ffffff"
+  },
+  "colorScheme": "dark",
+  "source": "official",
+  "isFeatured": false,
+  "installCommands": {
+    "ohMyZsh": "zsh themes:install xiong-chiamiov",
+    "direct": "git clone https://github.com/ohmyzsh/ohmyzsh.git ~/.oh-my-zsh && echo \"ZSH_THEME=xiong-chiamiov\" >> ~/.zshrc"
+  },
+  "lastUpdated": "2026-01-18"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "zhann",
+  "name": "zhann",
+  "description": "",
+  "category": "classic",
+  "tags": [
+    "git",
+    "svn"
+  ],
+  "colors": {
+    "primary": "#ffffff",
+    "background": "#000000",
+    "text": "#ffffff"
+  },
+  "colorScheme": "dark",
+  "source": "official",
+  "isFeatured": false,
+  "installCommands": {
+    "ohMyZsh": "zsh themes:install zhann",
+    "direct": "git clone https://github.com/ohmyzsh/ohmyzsh.git ~/.oh-my-zsh && echo \"ZSH_THEME=zhann\" >> ~/.zshrc"
+  },
+  "lastUpdated": "2026-01-18"
+}

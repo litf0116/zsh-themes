@@ -1,0 +1,25 @@
+{
+  "id": "ys",
+  "name": "ys",
+  "description": "",
+  "category": "classic",
+  "tags": [
+    "git",
+    "hg",
+    "svn",
+    "status"
+  ],
+  "colors": {
+    "primary": "#ffffff",
+    "background": "#000000",
+    "text": "#ffffff"
+  },
+  "colorScheme": "dark",
+  "source": "official",
+  "isFeatured": false,
+  "installCommands": {
+    "ohMyZsh": "zsh themes:install ys",
+    "direct": "git clone https://github.com/ohmyzsh/ohmyzsh.git ~/.oh-my-zsh && echo \"ZSH_THEME=ys\" >> ~/.zshrc"
+  },
+  "lastUpdated": "2026-01-18"
+}

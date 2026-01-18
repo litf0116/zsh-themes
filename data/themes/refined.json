@@ -1,0 +1,24 @@
+{
+  "id": "refined",
+  "name": "refined",
+  "description": "",
+  "category": "classic",
+  "tags": [
+    "git",
+    "hg",
+    "execution-time"
+  ],
+  "colors": {
+    "primary": "#ffffff",
+    "background": "#000000",
+    "text": "#ffffff"
+  },
+  "colorScheme": "dark",
+  "source": "official",
+  "isFeatured": false,
+  "installCommands": {
+    "ohMyZsh": "zsh themes:install refined",
+    "direct": "git clone https://github.com/ohmyzsh/ohmyzsh.git ~/.oh-my-zsh && echo \"ZSH_THEME=refined\" >> ~/.zshrc"
+  },
+  "lastUpdated": "2026-01-18"
+}

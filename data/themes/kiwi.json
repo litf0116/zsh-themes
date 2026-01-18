@@ -1,0 +1,24 @@
+{
+  "id": "kiwi",
+  "name": "kiwi",
+  "description": "",
+  "category": "classic",
+  "tags": [
+    "git",
+    "svn",
+    "battery"
+  ],
+  "colors": {
+    "primary": "#ffffff",
+    "background": "#000000",
+    "text": "#ffffff"
+  },
+  "colorScheme": "dark",
+  "source": "official",
+  "isFeatured": false,
+  "installCommands": {
+    "ohMyZsh": "zsh themes:install kiwi",
+    "direct": "git clone https://github.com/ohmyzsh/ohmyzsh.git ~/.oh-my-zsh && echo \"ZSH_THEME=kiwi\" >> ~/.zshrc"
+  },
+  "lastUpdated": "2026-01-18"
+}

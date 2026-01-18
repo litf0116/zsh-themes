@@ -1,4 +1,4 @@
-import { ZshTheme, CuratedConfig, THEME_CATEGORIES, ThemeCategory } from './types';
+import { ZshTheme, CuratedConfig, THEME_CATEGORIES } from './types';
 
 const MOCK_THEMES: ZshTheme[] = [
   {

@@ -1,0 +1,20 @@
+{
+  "id": "evan",
+  "name": "evan",
+  "description": "",
+  "category": "classic",
+  "tags": [],
+  "colors": {
+    "primary": "#ffffff",
+    "background": "#000000",
+    "text": "#ffffff"
+  },
+  "colorScheme": "dark",
+  "source": "official",
+  "isFeatured": false,
+  "installCommands": {
+    "ohMyZsh": "zsh themes:install evan",
+    "direct": "git clone https://github.com/ohmyzsh/ohmyzsh.git ~/.oh-my-zsh && echo \"ZSH_THEME=evan\" >> ~/.zshrc"
+  },
+  "lastUpdated": "2026-01-18"
+}

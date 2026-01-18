@@ -1,0 +1,20 @@
+{
+  "id": "rkj",
+  "name": "rkj",
+  "description": "",
+  "category": "classic",
+  "tags": [],
+  "colors": {
+    "primary": "#ffffff",
+    "background": "#000000",
+    "text": "#ffffff"
+  },
+  "colorScheme": "dark",
+  "source": "official",
+  "isFeatured": false,
+  "installCommands": {
+    "ohMyZsh": "zsh themes:install rkj",
+    "direct": "git clone https://github.com/ohmyzsh/ohmyzsh.git ~/.oh-my-zsh && echo \"ZSH_THEME=rkj\" >> ~/.zshrc"
+  },
+  "lastUpdated": "2026-01-18"
+}

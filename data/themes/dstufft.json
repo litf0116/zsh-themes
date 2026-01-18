@@ -1,0 +1,23 @@
+{
+  "id": "dstufft",
+  "name": "dstufft",
+  "description": "",
+  "category": "classic",
+  "tags": [
+    "git",
+    "hg"
+  ],
+  "colors": {
+    "primary": "#ffffff",
+    "background": "#000000",
+    "text": "#ffffff"
+  },
+  "colorScheme": "dark",
+  "source": "official",
+  "isFeatured": false,
+  "installCommands": {
+    "ohMyZsh": "zsh themes:install dstufft",
+    "direct": "git clone https://github.com/ohmyzsh/ohmyzsh.git ~/.oh-my-zsh && echo \"ZSH_THEME=dstufft\" >> ~/.zshrc"
+  },
+  "lastUpdated": "2026-01-18"
+}

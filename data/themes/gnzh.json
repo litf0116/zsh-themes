@@ -1,0 +1,23 @@
+{
+  "id": "gnzh",
+  "name": "gnzh",
+  "description": "",
+  "category": "classic",
+  "tags": [
+    "git",
+    "path"
+  ],
+  "colors": {
+    "primary": "#ffffff",
+    "background": "#000000",
+    "text": "#ffffff"
+  },
+  "colorScheme": "dark",
+  "source": "official",
+  "isFeatured": false,
+  "installCommands": {
+    "ohMyZsh": "zsh themes:install gnzh",
+    "direct": "git clone https://github.com/ohmyzsh/ohmyzsh.git ~/.oh-my-zsh && echo \"ZSH_THEME=gnzh\" >> ~/.zshrc"
+  },
+  "lastUpdated": "2026-01-18"
+}

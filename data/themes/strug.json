@@ -1,0 +1,23 @@
+{
+  "id": "strug",
+  "name": "strug",
+  "description": "",
+  "category": "classic",
+  "tags": [
+    "git",
+    "status"
+  ],
+  "colors": {
+    "primary": "#ffffff",
+    "background": "#000000",
+    "text": "#ffffff"
+  },
+  "colorScheme": "dark",
+  "source": "official",
+  "isFeatured": false,
+  "installCommands": {
+    "ohMyZsh": "zsh themes:install strug",
+    "direct": "git clone https://github.com/ohmyzsh/ohmyzsh.git ~/.oh-my-zsh && echo \"ZSH_THEME=strug\" >> ~/.zshrc"
+  },
+  "lastUpdated": "2026-01-18"
+}

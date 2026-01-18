@@ -19,14 +19,39 @@ export function TerminalPreview({ themeName = 'robbyrussell', className }: Termi
   useEffect(() => {
     if (!terminalRef.current) return;
 
+    const themeStyles: Record<string, { prompt: string; colors: { background: string; foreground: string } }> = {
+      robbyrussell: {
+        prompt: '\x1b[32muser@macbook\x1b[0m \x1b[34m~/projects\x1b[0m $ ',
+        colors: { background: '#000000', foreground: '#ffffff' },
+      },
+      agnoster: {
+        prompt: '\x1b[33m➜ \x1b[32m~/projects\x1b[0m \x1b[37m git:(main) \x1b[0m$ ',
+        colors: { background: '#1a1a2e', foreground: '#e0e0e0' },
+      },
+      powerlevel10k: {
+        prompt: '\x1b[38;5;208m╭─\x1b[0m\x1b[38;5;39muser\x1b[0m\x1b[38;5;208m@\x1b[0m\x1b[38;5;39mmacbook\x1b[0m\x1b[38;5;208m in \x1b[0m\x1b[38;5;197m~/projects\x1b[0m\x1b[38;5;208m on \x1b[0m\x1b[38;5;197mgit:main\x1b[0m\x1b[38;5;208m\x1b[0m \x1b[38;5;208m❯\x1b[0m ',
+        colors: { background: '#1a1a2e', foreground: '#e0e0e0' },
+      },
+      minimal: {
+        prompt: '\x1b[32muser@macbook\x1b[0m $ ',
+        colors: { background: '#000000', foreground: '#ffffff' },
+      },
+      af_magic: {
+        prompt: '\x1b[32m➜ \x1b[37m~/projects\x1b[0m $ ',
+        colors: { background: '#1a1a2e', foreground: '#e0e0e0' },
+      },
+    };
+
+    const style = themeStyles[themeName] || themeStyles.robbyrussell;
+
     const terminal = new Terminal({
       cursorBlink: true,
       cursorStyle: 'block',
       fontFamily: 'Menlo, Monaco, "Courier New", monospace',
       fontSize: 14,
       theme: {
-        background: '#1a1a2e',
-        foreground: '#e0e0e0',
+        background: style.colors.background,
+        foreground: style.colors.foreground,
         cursor: '#ffffff',
         selectionBackground: '#444444',
       },
@@ -58,20 +83,20 @@ export function TerminalPreview({ themeName = 'robbyrussell', className }: Termi
 
         const currentCmd = commands[commandIndex];
 
-        terminal.write(`\r\n\x1b[32muser@macbook\x1b[0m \x1b[34m~/projects\x1b[0m $ ${currentCmd.cmd}\r\n`);
+        terminal.write(`\r\n${style.prompt}${currentCmd.cmd}\r\n`);
         
         setTimeout(() => {
           terminal.write(`${currentCmd.output}\r\n`);
           commandIndex++;
 
           setTimeout(() => {
-            terminal.write(`\x1b[32muser@macbook\x1b[0m \x1b[34m~/projects\x1b[0m $ `);
+            terminal.write(style.prompt);
             setTimeout(runCommand, 500);
           }, 300);
         }, 200);
       };
 
-      terminal.write(`\x1b[32muser@macbook\x1b[0m \x1b[34m~/projects\x1b[0m $ `);
+      terminal.write(style.prompt);
       setTimeout(runCommand, 1000);
     };
 

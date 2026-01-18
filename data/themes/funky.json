@@ -1,0 +1,22 @@
+{
+  "id": "funky",
+  "name": "funky",
+  "description": "",
+  "category": "classic",
+  "tags": [
+    "status"
+  ],
+  "colors": {
+    "primary": "#ffffff",
+    "background": "#000000",
+    "text": "#ffffff"
+  },
+  "colorScheme": "dark",
+  "source": "official",
+  "isFeatured": false,
+  "installCommands": {
+    "ohMyZsh": "zsh themes:install funky",
+    "direct": "git clone https://github.com/ohmyzsh/ohmyzsh.git ~/.oh-my-zsh && echo \"ZSH_THEME=funky\" >> ~/.zshrc"
+  },
+  "lastUpdated": "2026-01-18"
+}

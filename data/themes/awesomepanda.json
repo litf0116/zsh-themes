@@ -1,0 +1,24 @@
+{
+  "id": "awesomepanda",
+  "name": "awesomepanda",
+  "description": "",
+  "category": "classic",
+  "tags": [
+    "git",
+    "svn",
+    "status"
+  ],
+  "colors": {
+    "primary": "#ffffff",
+    "background": "#000000",
+    "text": "#ffffff"
+  },
+  "colorScheme": "dark",
+  "source": "official",
+  "isFeatured": false,
+  "installCommands": {
+    "ohMyZsh": "zsh themes:install awesomepanda",
+    "direct": "git clone https://github.com/ohmyzsh/ohmyzsh.git ~/.oh-my-zsh && echo \"ZSH_THEME=awesomepanda\" >> ~/.zshrc"
+  },
+  "lastUpdated": "2026-01-18"
+}

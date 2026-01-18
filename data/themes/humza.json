@@ -1,0 +1,22 @@
+{
+  "id": "humza",
+  "name": "humza",
+  "description": "",
+  "category": "classic",
+  "tags": [
+    "git"
+  ],
+  "colors": {
+    "primary": "#ffffff",
+    "background": "#000000",
+    "text": "#ffffff"
+  },
+  "colorScheme": "dark",
+  "source": "official",
+  "isFeatured": false,
+  "installCommands": {
+    "ohMyZsh": "zsh themes:install humza",
+    "direct": "git clone https://github.com/ohmyzsh/ohmyzsh.git ~/.oh-my-zsh && echo \"ZSH_THEME=humza\" >> ~/.zshrc"
+  },
+  "lastUpdated": "2026-01-18"
+}
