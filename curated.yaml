@@ -1,0 +1,53 @@
+# zsh-themes 精选主题配置
+# 本文件定义精选主题和分类
+
+# 精选主题列表（首页展示）
+featured:
+  - agnoster
+  - powerlevel10k
+  - robbyrussell
+  - ys
+  - arrow
+  - af-magic
+
+# 分类主题列表
+categories:
+  # 简约派：纯文字提示符，无额外装饰
+  minimal:
+    - stripped
+    - apple
+    - simple
+    - minimal
+    - peepcode
+
+  # 炫酷系：Nerd Font 图标、ASCII 艺术字
+  showcase:
+    - powerlevel10k
+    - agnoster
+    - powerline
+    - bullet-train
+    - spaceship-prompt
+
+  # 极客风：Git 状态、系统信息显示
+  geek:
+    - af-magic
+    - robbyrussell
+    - cynic
+    - daedalus
+    - essembeh
+
+  # 实用派：多行提示符、目录跳转
+  productive:
+    -avit
+    - cloud
+    - half-life
+    - nano
+    - suvash
+
+  # 复刻系：经典主题移植
+  classic:
+    - ys
+    - kolo
+    - maran
+    - jreese
+    - josh
